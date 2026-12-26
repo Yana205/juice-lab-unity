@@ -1,0 +1,18 @@
+{
+    "name": "JuiceLab.Tests.EditMode",
+    "rootNamespace": "JuiceLab.Tests",
+    "references": [
+        "JuiceLab.Core", "JuiceLab.Common", "JuiceLab.Data", "JuiceLab.Feel", "JuiceLab.Vfx", "JuiceLab.Audio",
+        "JuiceLab.Board", "JuiceLab.Reward", "JuiceLab.UI", "JuiceLab.App", "JuiceLab.Editor",
+        "UnityEngine.UI", "Unity.TextMeshPro", "UnityEngine.TestRunner", "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

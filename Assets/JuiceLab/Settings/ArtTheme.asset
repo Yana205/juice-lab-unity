@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34c02d9ee865d447f9e8b9412313bcb8, type: 3}
+  m_Name: ArtTheme
+  m_EditorClassIdentifier: JuiceLab.Data::JuiceLab.ArtTheme
+  items:
+  - {fileID: 21300000, guid: 457e61c9c47e34869be10ed292e17e76, type: 3}
+  - {fileID: 21300000, guid: 21d1f012a46014b4ba2e24809c7b6aaa, type: 3}
+  - {fileID: 21300000, guid: 7ccd5fec9a01b4a7da0b484b84d53bcb, type: 3}
+  - {fileID: 21300000, guid: 63b2a920ff35a4bf28662874f12f1e77, type: 3}
+  - {fileID: 21300000, guid: 71553cabdd8fb43959a99730740f2089, type: 3}
+  cell: {fileID: 21300000, guid: 2d73ee7ebc0e442a38729a6eb6aeb780, type: 3}
+  boardFrame: {fileID: 21300000, guid: e86ad54b6cb684a829e917f11177745c, type: 3}
+  background: {fileID: 21300000, guid: a952b5210c1c446538812242147d1145, type: 3}
+  chestBase: {fileID: 21300000, guid: 3ee04d9b7283a45af9d24b315713b4a5, type: 3}
+  chestLid: {fileID: 21300000, guid: efd374e05b5d549a68d631f491c8d5f5, type: 3}
+  chestShadow: {fileID: 21300000, guid: cd5a22023c73547abaaabda07a78f7e1, type: 3}
+  prize: {fileID: 21300000, guid: 3aadf50478894474e9f530bda447d2fc, type: 3}
+  coin: {fileID: 21300000, guid: 0f6d3eab1946348c6ab13b5e35c90619, type: 3}
+  glow: {fileID: 21300000, guid: de31c2ea3ddcc4037a8dc886b8b7754c, type: 3}
+  spark: {fileID: 21300000, guid: 23a3bcb91744a4e2cb2018ed7d98a8cd, type: 3}
+  puff: {fileID: 21300000, guid: 699532388d7004cc2a3df1a6b729f957, type: 3}
+  white: {fileID: 21300000, guid: f0e9b2de87f234a6fadacc09083b999c, type: 3}
+  noise: {fileID: 2800000, guid: 87c014a3a7bed4b749f2285526ff263c, type: 3}
+  panel: {fileID: 21300000, guid: 505b50607b09e46ef8f942a0019bada7, type: 3}
+  button: {fileID: 21300000, guid: b9b97fdf71ef649aca351c85df008d14, type: 3}

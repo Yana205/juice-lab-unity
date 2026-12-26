@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b7be717ca13742539312a62716f0f90, type: 3}
+  m_Name: Casual mobile
+  m_EditorClassIdentifier: JuiceLab.Data::JuiceLab.FeelPreset
+  note: 'The default: clear and bouncy, sized for a casual merge or match game on
+    a phone.'
+  values:
+    itemMoveMs: 120
+    itemSpawnMs: 240
+    mergePopMs: 280
+    deliverMs: 420
+    dragScale: 1.15
+    chestDropHeight: 8
+    lidLift: 0.25
+    lidTilt: 52
+    prizeRise: 1.7
+    squashOn: 1
+    mergePop: 0.35
+    chestLandSquash: 0.28
+    chestOpenStretch: 0.22
+    walletPunch: 0.25
+    anticipationOn: 1
+    rattleDegrees: 7
+    rattleEveryMs: 1100
+    shakeOn: 1
+    shakeAmplitude: 0.16
+    shakeFrequency: 26
+    hitStopOn: 1
+    raysOn: 1
+    raysIntensity: 0.85
+    raysSpeed: 0.06
+    raysCount: 12
+    dimOn: 1
+    dimAlpha: 0.62
+    flashOn: 1
+    flashAlpha: 0.7
+    coinsOn: 1
+    coinCount: 14
+    coinSpread: 1.5
+    coinArcOn: 1
+    coinArcHeight: 1.4
+    coinStaggerMs: 45
+    counterTickOn: 1
+    dissolveOn: 1
+    dissolveEdgeWidth: 0.09
+    dissolveEdgeColor: {r: 2.2, g: 1.5, b: 0.5, a: 1}
+    shineOn: 1
+    shineWidth: 0.22
+    sparklesOn: 1
+    sparkleCount: 22
+    coinBurstCount: 16
+    dustOn: 1
+    dustCount: 9
+    soundOn: 1
+    volume: 0.8
+    pitchSpread: 0.08

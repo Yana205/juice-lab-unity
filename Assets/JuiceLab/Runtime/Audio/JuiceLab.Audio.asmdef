@@ -1,0 +1,7 @@
+{
+    "name": "JuiceLab.Audio",
+    "rootNamespace": "JuiceLab",
+    "references": ["JuiceLab.Core", "JuiceLab.Common", "JuiceLab.Data"],
+    "includePlatforms": [],
+    "autoReferenced": true
+}

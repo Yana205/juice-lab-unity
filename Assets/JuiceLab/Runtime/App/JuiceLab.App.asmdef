@@ -1,0 +1,7 @@
+{
+    "name": "JuiceLab.App",
+    "rootNamespace": "JuiceLab",
+    "references": ["JuiceLab.Core", "JuiceLab.Common", "JuiceLab.Data", "JuiceLab.Feel", "JuiceLab.Vfx", "JuiceLab.Audio", "JuiceLab.Board", "JuiceLab.Reward", "JuiceLab.UI"],
+    "includePlatforms": [],
+    "autoReferenced": true
+}

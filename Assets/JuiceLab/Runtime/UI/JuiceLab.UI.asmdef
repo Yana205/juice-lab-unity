@@ -1,0 +1,7 @@
+{
+    "name": "JuiceLab.UI",
+    "rootNamespace": "JuiceLab",
+    "references": ["JuiceLab.Core", "JuiceLab.Common", "JuiceLab.Data", "JuiceLab.Feel", "JuiceLab.Vfx", "UnityEngine.UI", "Unity.TextMeshPro"],
+    "includePlatforms": [],
+    "autoReferenced": true
+}

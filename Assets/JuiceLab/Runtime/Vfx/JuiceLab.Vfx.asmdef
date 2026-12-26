@@ -1,0 +1,7 @@
+{
+    "name": "JuiceLab.Vfx",
+    "rootNamespace": "JuiceLab",
+    "references": ["JuiceLab.Core", "JuiceLab.Common", "JuiceLab.Data", "UnityEngine.UI"],
+    "includePlatforms": [],
+    "autoReferenced": true
+}

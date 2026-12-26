@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc7ec394564cf4516a302d73e25a1028, type: 3}
+  m_Name: FeelSettings
+  m_EditorClassIdentifier: JuiceLab.Data::JuiceLab.FeelSettings
+  presetName: Casual mobile
+  values:
+    itemMoveMs: 120
+    itemSpawnMs: 240
+    mergePopMs: 280
+    deliverMs: 420
+    dragScale: 1.15
+    chestDropHeight: 8
+    lidLift: 0.25
+    lidTilt: 52
+    prizeRise: 1.7
+    squashOn: 1
+    mergePop: 0.35
+    chestLandSquash: 0.28
+    chestOpenStretch: 0.22
+    walletPunch: 0.25
+    anticipationOn: 1
+    rattleDegrees: 7
+    rattleEveryMs: 1100
+    shakeOn: 1
+    shakeAmplitude: 0.16
+    shakeFrequency: 26
+    hitStopOn: 1
+    raysOn: 1
+    raysIntensity: 0.85
+    raysSpeed: 0.06
+    raysCount: 12
+    dimOn: 1
+    dimAlpha: 0.62
+    flashOn: 1
+    flashAlpha: 0.7
+    coinsOn: 1
+    coinCount: 14
+    coinSpread: 1.5
+    coinArcOn: 1
+    coinArcHeight: 1.4
+    coinStaggerMs: 45
+    counterTickOn: 1
+    dissolveOn: 1
+    dissolveEdgeWidth: 0.09
+    dissolveEdgeColor: {r: 2.2, g: 1.5, b: 0.5, a: 1}
+    shineOn: 1
+    shineWidth: 0.22
+    sparklesOn: 1
+    sparkleCount: 22
+    coinBurstCount: 16
+    dustOn: 1
+    dustCount: 9
+    soundOn: 1
+    volume: 0.8
+    pitchSpread: 0.08
+  presets:
+  - {fileID: 11400000, guid: d6cc841d1901044a99e8dd69d6a53dc9, type: 2}
+  - {fileID: 11400000, guid: 3d4bf7d5dcb9e4cb4a990c062add6749, type: 2}
+  - {fileID: 11400000, guid: bcec1d6b50c7c4c0ca1446028dad360d, type: 2}
+  - {fileID: 11400000, guid: d4bb6fe3c7ddb46488343cf78f55e9bf, type: 2}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>{{{ PRODUCT_NAME }}}</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #2A2552; overflow: hidden; }
+    /* The canvas fills the window on a phone; on a wider screen it stays a phone-shaped column in the middle. */
+    #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+    #unity-canvas { width: 100%; height: 100%; max-width: calc(100vh * 0.5625); background: #2A2552; touch-action: none; }
+    @media (orientation: landscape) and (max-height: 520px) { #unity-canvas { max-width: none; } }
+    #loading { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(60vw, 260px); font: 600 14px system-ui, sans-serif; color: #FFF3D6; text-align: center; }
+    #bar { height: 10px; margin-top: 10px; border-radius: 5px; background: rgba(255, 243, 214, 0.2); overflow: hidden; }
+    #fill { height: 100%; width: 0; background: #FFC83D; transition: width 0.1s linear; }
+  </style>
+</head>
+<body>
+  <div id="stage"><canvas id="unity-canvas" tabindex="-1"></canvas></div>
+  <div id="loading">{{{ PRODUCT_NAME }}}<div id="bar"><div id="fill"></div></div></div>
+  <script src="Build/{{{ LOADER_FILENAME }}}"></script>
+  <script>
+    var config = {
+      dataUrl: "Build/{{{ DATA_FILENAME }}}",
+      frameworkUrl: "Build/{{{ FRAMEWORK_FILENAME }}}",
+#if USE_THREADS
+      workerUrl: "Build/{{{ WORKER_FILENAME }}}",
+#endif
+#if USE_WASM
+      codeUrl: "Build/{{{ CODE_FILENAME }}}",
+#endif
+#if SYMBOLS_FILENAME
+      symbolsUrl: "Build/{{{ SYMBOLS_FILENAME }}}",
+#endif
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+      productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+      productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+      matchWebGLToCanvasSize: true,
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
+    };
+    createUnityInstance(document.querySelector("#unity-canvas"), config, function (progress) {
+      document.querySelector("#fill").style.width = Math.round(progress * 100) + "%";
+    }).then(function () {
+      document.querySelector("#loading").remove();
+    }).catch(function (message) {
+      document.querySelector("#loading").textContent = "Could not start: " + message;
+    });
+  </script>
+</body>
+</html>

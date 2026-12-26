@@ -1,0 +1,7 @@
+{
+    "name": "JuiceLab.Board",
+    "rootNamespace": "JuiceLab",
+    "references": ["JuiceLab.Core", "JuiceLab.Common", "JuiceLab.Data", "JuiceLab.Feel", "Unity.InputSystem", "UnityEngine.UI"],
+    "includePlatforms": [],
+    "autoReferenced": true
+}

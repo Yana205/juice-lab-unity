@@ -1,0 +1,7 @@
+{
+    "name": "JuiceLab.Common",
+    "rootNamespace": "JuiceLab",
+    "references": ["JuiceLab.Core"],
+    "includePlatforms": [],
+    "autoReferenced": true
+}

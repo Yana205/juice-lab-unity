@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b7be717ca13742539312a62716f0f90, type: 3}
+  m_Name: Over the top
+  m_EditorClassIdentifier: JuiceLab.Data::JuiceLab.FeelPreset
+  note: Everything turned up. Good for finding the limit, then pulling back.
+  values:
+    itemMoveMs: 120
+    itemSpawnMs: 240
+    mergePopMs: 280
+    deliverMs: 420
+    dragScale: 1.3
+    chestDropHeight: 8
+    lidLift: 0.5
+    lidTilt: 78
+    prizeRise: 2.1
+    squashOn: 1
+    mergePop: 0.6
+    chestLandSquash: 0.45
+    chestOpenStretch: 0.4
+    walletPunch: 0.5
+    anticipationOn: 1
+    rattleDegrees: 13
+    rattleEveryMs: 700
+    shakeOn: 1
+    shakeAmplitude: 0.38
+    shakeFrequency: 34
+    hitStopOn: 1
+    raysOn: 1
+    raysIntensity: 1.5
+    raysSpeed: 0.14
+    raysCount: 16
+    dimOn: 1
+    dimAlpha: 0.75
+    flashOn: 1
+    flashAlpha: 1
+    coinsOn: 1
+    coinCount: 24
+    coinSpread: 2.4
+    coinArcOn: 1
+    coinArcHeight: 2.6
+    coinStaggerMs: 30
+    counterTickOn: 1
+    dissolveOn: 1
+    dissolveEdgeWidth: 0.16
+    dissolveEdgeColor: {r: 2.2, g: 1.5, b: 0.5, a: 1}
+    shineOn: 1
+    shineWidth: 0.35
+    sparklesOn: 1
+    sparkleCount: 48
+    coinBurstCount: 32
+    dustOn: 1
+    dustCount: 18
+    soundOn: 1
+    volume: 1
+    pitchSpread: 0.14

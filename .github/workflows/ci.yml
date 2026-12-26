@@ -1,0 +1,75 @@
+# Runs the EditMode tests with GameCI (Unity in a container).
+#
+# Unity needs a license to start, even for tests. So this workflow is honest about it:
+#   - With the UNITY_LICENSE secret (plus UNITY_EMAIL and UNITY_PASSWORD) set in the repository, the tests run.
+#   - Without it, the test job is skipped and a notice says why. Nothing is faked green.
+# How to get the license file: https://game.ci/docs/github/activation
+# The PlayMode test and the builds are not run here: they need a graphics device and are run locally (see README).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  license:
+    name: Is a Unity license configured?
+    runs-on: ubuntu-latest
+    outputs:
+      configured: ${{ steps.check.outputs.configured }}
+    steps:
+      - id: check
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        run: |
+          if [ -n "$UNITY_LICENSE" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Unity tests skipped::The UNITY_LICENSE secret is not set, so the EditMode tests did not run. Run them locally: see README, Tests."
+          fi
+
+  editmode-tests:
+    name: EditMode tests
+    needs: license
+    if: needs.license.outputs.configured == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
+          restore-keys: Library-
+
+      - uses: game-ci/unity-test-runner@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          testMode: editmode
+          artifactsPath: TestResults
+          githubToken: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editmode-test-results
+          path: TestResults
+
+  docs-rules:
+    name: Writing rule (no long dashes)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: No long dashes in docs, code or shaders
+        run: |
+          if grep -rIl --include='*.md' --include='*.cs' --include='*.shader' --include='*.yml' --include='*.html' -e $'\u2014' -e $'\u2013' . ; then
+            echo "::error::Long dashes found in the files above. Use a comma, a colon or parentheses."
+            exit 1
+          fi

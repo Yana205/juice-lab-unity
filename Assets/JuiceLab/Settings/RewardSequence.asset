@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fce7c551050564480a45404d2589a5b5, type: 3}
+  m_Name: RewardSequence
+  m_EditorClassIdentifier: JuiceLab.Data::JuiceLab.RewardSequence
+  steps:
+  - kind: 0
+    phase: 0
+    startMs: 0
+    durationMs: 250
+    note: The board dims
+  - kind: 1
+    phase: 0
+    startMs: 0
+    durationMs: 380
+    note: The chest falls in, stretched
+  - kind: 2
+    phase: 0
+    startMs: 380
+    durationMs: 240
+    note: 'It lands: squash, dust, thud, small shake'
+  - kind: 3
+    phase: 0
+    startMs: 420
+    durationMs: 500
+    note: Rays fade in behind it
+  - kind: 4
+    phase: 0
+    startMs: 800
+    durationMs: 0
+    note: It rattles until the tap
+  - kind: 5
+    phase: 0
+    startMs: 900
+    durationMs: 0
+    note: '"Tap to open" pulses'
+  - kind: 6
+    phase: 1
+    startMs: 0
+    durationMs: 60
+    note: The game freezes for 4 frames
+  - kind: 7
+    phase: 1
+    startMs: 60
+    durationMs: 260
+    note: The lid flies up, the chest stretches
+  - kind: 8
+    phase: 1
+    startMs: 60
+    durationMs: 160
+    note: A white flash
+  - kind: 9
+    phase: 1
+    startMs: 60
+    durationMs: 380
+    note: The camera shakes
+  - kind: 10
+    phase: 1
+    startMs: 100
+    durationMs: 520
+    note: Coins jump out and scatter
+  - kind: 11
+    phase: 1
+    startMs: 100
+    durationMs: 600
+    note: Sparkles and small coins
+  - kind: 12
+    phase: 1
+    startMs: 430
+    durationMs: 750
+    note: The prize rises and dissolves in
+  - kind: 14
+    phase: 1
+    startMs: 620
+    durationMs: 520
+    note: Coins arc to the wallet, one after another
+  - kind: 15
+    phase: 1
+    startMs: 1140
+    durationMs: 900
+    note: The wallet number counts up
+  - kind: 13
+    phase: 1
+    startMs: 1250
+    durationMs: 450
+    note: Light sweeps across the prize
+  - kind: 16
+    phase: 1
+    startMs: 2600
+    durationMs: 480
+    note: Everything fades, back to the board
