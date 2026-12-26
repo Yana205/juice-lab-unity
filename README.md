@@ -11,7 +11,9 @@ A portfolio project by Yana Ifraimov. Unity 6 (6000.3.14f1), URP 2D, C#. It is a
 
 These pictures are frames rendered by Unity from the project's own play mode test (see "Tests").
 
-**Web twin:** [Juice Lab (web)](https://juice-lab-yana.vercel.app) is the same idea in TypeScript and plays instantly in a browser.
+**Play it in the browser (WebGL build):** https://yana205.github.io/juice-lab-unity/
+
+**Web twin:** [Juice Lab (web)](https://yana205.github.io/juice-lab/) is the same idea in TypeScript and plays instantly in a browser.
 The four presets have the same names in both, and the shared steps use the same times.
 This project is the Unity side: shaders, particles, editor tools, budgets.
 
