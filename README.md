@@ -195,3 +195,8 @@ Or open the project in the editor, open `Assets/JuiceLab/Scenes/Game.unity` and 
 - No sprite atlas yet (see "Performance budget").
 - Replay reward pays the same coins again, on purpose, so the counter has something to count.
 - Next: a sprite atlas with the dissolve UV remap, a haptics layer, and a timeline view in the Feel Tuner that draws the sequence as bars.
+
+## Related projects
+
+- [juice-lab](https://github.com/Yana205/juice-lab): the web twin (TypeScript, PixiJS, GLSL) with a live tuning panel. [Play it](https://yana205.github.io/juice-lab/).
+- Architecture, module diagram and the rules this project follows: [Docs/ARCHITECTURE.md](Docs/ARCHITECTURE.md). Reward timing table: [Docs/BREAKDOWN.md](Docs/BREAKDOWN.md).
